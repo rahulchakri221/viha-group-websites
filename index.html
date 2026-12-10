@@ -288,27 +288,35 @@
     .section-head p { font-size: 0.95rem; color: var(--text-muted); }
     .section-cta-wrap { margin-top: 28px; text-align: center; }
 
-    /* ================= CLIENTS CIRCLE GRID ================= */
+    /* ================= CLIENTS CIRCLE GRID (ORIGINAL BRAND LOGOS) ================= */
     .clients-circle-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 14px; text-align: center; }
     .client-circle-item { display: flex; flex-direction: column; align-items: center; }
     .circle-badge {
-      width: 88px;
-      height: 88px;
+      width: 96px;
+      height: 96px;
       border-radius: 50%;
-      background: #F3F4F6;
+      background: #FFFFFF;
       border: 1.5px solid #E5E7EB;
+      box-shadow: 0 4px 14px rgba(16, 24, 40, 0.06);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 4px;
-      color: var(--primary);
+      padding: 15px;
       margin-bottom: 10px;
-      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .client-circle-item:hover .circle-badge { transform: translateY(-4px); border-color: var(--primary); background: var(--primary-soft); }
-    .circle-badge svg { width: 24px; height: 24px; }
-    .client-code { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; }
+    .client-circle-item:hover .circle-badge {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(242, 84, 27, 0.14);
+    }
+    .client-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
     .client-circle-item h3 { font-size: 0.96rem; font-weight: 700; color: var(--text-dark); }
     .client-circle-item span { font-size: 0.76rem; color: var(--text-muted); }
 
@@ -804,7 +812,7 @@
     </div>
   </section>
 
-  <!-- ================= ENTERPRISE CLIENTS ================= -->
+  <!-- ================= ENTERPRISE CLIENTS (ORIGINAL BRAND LOGOS) ================= -->
   <section class="section-block" id="clients">
     <div class="container">
       <div class="section-head">
@@ -813,43 +821,114 @@
       </div>
 
       <div class="clients-circle-grid">
+        <!-- 1. JMC Projects -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="building"></i><span class="client-code">JMC</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/jmcprojects.com"
+              alt="JMC Projects Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=jmcprojects.com&sz=128';"
+            />
+          </div>
           <h3>JMC Projects</h3>
           <span>Infrastructure Partner</span>
         </div>
+
+        <!-- 2. Larsen & Toubro -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="landmark"></i><span class="client-code">L&amp;T</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/larsentoubro.com"
+              alt="Larsen & Toubro Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=larsentoubro.com&sz=128';"
+            />
+          </div>
           <h3>Larsen &amp; Toubro</h3>
           <span>Engineering &amp; Construction</span>
         </div>
+
+        <!-- 3. Nambiar Builders -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="home"></i><span class="client-code">NB</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/nambiarbuilders.com"
+              alt="Nambiar Builders Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=nambiarbuilders.com&sz=128';"
+            />
+          </div>
           <h3>Nambiar Builders</h3>
           <span>Residential &amp; Commercial</span>
         </div>
+
+        <!-- 4. Indhya Estate -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="compass"></i><span class="client-code">IE</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/indhyaestate.com"
+              alt="Indhya Estate Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=indhyaestate.com&sz=128';"
+            />
+          </div>
           <h3>Indhya Estate</h3>
           <span>Real Estate Development</span>
         </div>
+
+        <!-- 5. Svamitva Land Marks -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="castle"></i><span class="client-code">SLM</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/svamitva.com"
+              alt="Svamitva Land Marks Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=svamitva.com&sz=128';"
+            />
+          </div>
           <h3>Svamitva Land Marks</h3>
           <span>Landmark Projects</span>
         </div>
+
+        <!-- 6. MFAR Constructions -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="factory"></i><span class="client-code">MFAR</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/mfar.com"
+              alt="MFAR Constructions Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=mfar.com&sz=128';"
+            />
+          </div>
           <h3>MFAR Constructions</h3>
           <span>Commercial &amp; Industrial</span>
         </div>
+
+        <!-- 7. B. L. Kashyap -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="crane"></i><span class="client-code">BLK</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/blkashyap.com"
+              alt="B. L. Kashyap Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=blkashyap.com&sz=128';"
+            />
+          </div>
           <h3>B. L. Kashyap</h3>
           <span>Civil &amp; Structural Works</span>
         </div>
+
+        <!-- 8. KPC Projects -->
         <div class="client-circle-item">
-          <div class="circle-badge"><i data-lucide="hard-hat"></i><span class="client-code">KPC</span></div>
+          <div class="circle-badge">
+            <img
+              src="https://logo.clearbit.com/kpcprojects.com"
+              alt="KPC Projects Logo"
+              class="client-logo-img"
+              onerror="this.onerror=null; this.src='https://www.google.com/s2/favicons?domain=kpcprojects.com&sz=128';"
+            />
+          </div>
           <h3>KPC Projects</h3>
           <span>Turnkey Execution</span>
         </div>
@@ -1217,7 +1296,7 @@
     </div>
   </footer>
 
-  <!-- ================= STICKY BOTTOM CTA BAR ================= -->
+  <!-- ================= STICKY BOTTOM CTA PILL ================= -->
   <div class="sticky-bottom-bar">
     <button type="button" class="sticky-cta-pill open-modal-btn" data-subject="Free Construction Consultation">
       <i data-lucide="message-square-plus"></i>
